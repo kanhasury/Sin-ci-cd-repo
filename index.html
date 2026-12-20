@@ -1,63 +1,35 @@
-<!DOCTYPE html>
+<!DOCTYPE htm1>
+
+2
+
+index.html
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
 <html>
+
 <head>
-	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
-	<title></title>
-	<meta name="generator" content="LibreOffice 26.8.2.2 (Linux)"/>
-	<meta name="created" content="00:00:00"/>
-	<meta name="changed" content="00:00:00"/>
-	<style type="text/css">
-		@page { size: 8.27in 11.69in; margin: 0.79in }
-		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
-		pre { font-size: 10pt; font-family: "Liberation Mono", monospace; background: transparent }
-	</style>
+
+<title>CI/CD Demo</title>
+
 </head>
-<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre>version: 0.2
 
-phases:
+<body style="font-family: Arial; text-align: center; margin-top: 80px;"> <h1>Attari Classes CI/CD Demo Version 1</h1> <h2>GitHub---CodePipeline---CodeBuild---S3</h2> <p>This website is deployed automatically using AWS CI/CD.</p> </body>
 
-&nbsp; install:
+11
 
-&nbsp;&nbsp;&nbsp; commands:
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - echo &quot;Install phase started&quot;
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - echo &quot;No software installation required for static HTML website&quot;
-
-&nbsp; pre_build:
-
-&nbsp;&nbsp;&nbsp; commands:
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - echo &quot;CI validation started&quot;
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - echo &quot;Checking whether index.html exists&quot;
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - test -f index.html
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - echo &quot;Checking whether Attari Classes text exists&quot;
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - grep -q &quot;Attari Classes&quot; index.html
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - echo &quot;CI validation passed&quot;
-
-&nbsp; build:
-
-&nbsp;&nbsp;&nbsp; commands:
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - echo &quot;Build phase started&quot;
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - mkdir -p build
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - cp index.html build/
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - echo &quot;Build completed successfully&quot;
-
-artifacts:
-
-&nbsp; base-directory: build
-
-&nbsp; files:
-
-&nbsp;&nbsp;&nbsp; - '**/*'</pre>
-</body>
-</html>
+</htm1>
